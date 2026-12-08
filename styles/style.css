@@ -1,0 +1,140 @@
+body{
+    background-color: #172333;
+    width: 2000px;
+    display: flex;
+    flex-direction: column;
+margin: auto;
+
+
+}
+
+header{
+    display: block;
+    text-align: center;
+    padding: 0;
+    margin: 10px 10px;
+    margin-bottom: 5px;
+    background-color:#263B52;
+    border-radius: 20px;
+    color: #F3EBDD;}
+
+header h1{
+    font-family: "Spicy Rice", serif;
+    font-weight: 300px;
+    font-size: 100px;
+    color: #F3EBDD;
+}
+
+header p{
+    font-family: "Spicy Rice", serif;
+    font-weight: 40px;
+    font-size: 60px;
+    color: #D5B779;
+}
+
+nav {
+    display: flex;
+    flex-direction: column;
+    background-color: #263B52;
+    margin: 10px 10px;
+    padding: 20px;
+
+    position: fixed;
+    left: 25px;
+    top: 50px;
+
+    border-radius: 20px;
+    border-color: #172333;
+}
+
+nav a{
+    color: #D5B779;
+    text-decoration: none;
+    font-family:'Gill Sans', sans-serif;
+    font-size: 35px;
+    margin: 10px 10px;
+}
+
+nav a:hover{
+    background-color: #172333;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+@media (max-width: 1000px) {
+    nav {
+        position: static;
+        transform: none;
+        width: auto;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+h1, p{
+    margin: 0;
+}
+
+h2{
+    color: #F3EBDD;
+    font-family: "Spicy Rice", serif;
+    font-weight: 300;
+    font-size: 40px;
+}
+
+h3{
+    color: #D5B779;
+    font-size: 30px;
+}
+
+main h4,p{
+    color: #172333;
+    font-size: 30px;
+    margin: 0;
+}
+
+section{
+    background-color: #263B52;
+    margin: 50px 20px;
+    border-radius: 50px;
+    padding: 30px;
+}
+
+
+.funko-card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    width: 170px;
+    padding: 12px;
+
+    background-color: #F3EBDD;
+    border: 3px solid #172333;
+    border-radius: 25px;
+
+    box-sizing: border-box;
+    text-align: center;
+}
+
+
+
+.funko-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: contain;
+}
+
+
+.funko-row{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.funko-group{
+    display: block;
+}
+
+
